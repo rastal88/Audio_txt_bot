@@ -1,0 +1,9 @@
+.git
+.gitignore
+.env
+.idea
+venv
+__pycache__
+*.pyc
+screenshots
+README.md
